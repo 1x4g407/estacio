@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engenharia de Software · Estacio local</title>
+<meta name="description" content="Cópia local navegável e offline das disciplinas de Engenharia de Software (Estácio): Tópicos de Big Data em Python, Desenvolvimento de Back-end, Linhas de Produtos de Software e História dos Povos Indígenas e Afro-descendentes completos para estudo.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">E</span>
+      <div class="brand-text"><strong id="brand-disciplina">Engenharia de Software</strong>
+      <span id="brand-tema">Estacio local · cópia offline</span></div>
+    </div>
+    <div class="topbar-actions">
+      <button id="btn-busca" class="icon-btn" type="button" aria-label="Buscar no tema">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Buscar</span>
+      </button>
+      <button id="btn-menu" class="icon-btn menu-btn" type="button" aria-label="Abrir menu de módulos" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="progresso" role="progressbar" aria-label="Progresso do tema" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progresso">
+    <div class="progresso-barra" id="progresso-barra"></div>
+  </div>
+</header>
+
+<div class="layout">
+  <main class="conteudo" id="conteudo" tabindex="-1"></main>
+  <div class="menu-fundo" id="menu-fundo" hidden></div>
+  <aside class="menu" id="menu" aria-label="Menu do tema">
+    <div class="menu-topo">
+      <h2>Menu</h2>
+      <button id="btn-fechar-menu" class="icon-btn so-mobile" type="button" aria-label="Fechar menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="menu-tema" id="menu-tema"></p>
+    <div class="menu-progresso"><span id="menu-progresso-texto"></span>
+      <div class="mini-barra"><div id="mini-barra-fill"></div></div>
+    </div>
+    <div class="menu-abas" role="tablist">
+      <button role="tab" id="aba-modulos" aria-selected="true" type="button">Módulos</button>
+      <button role="tab" id="aba-marcacoes" aria-selected="false" type="button">Marcações</button>
+    </div>
+    <nav id="menu-lista" aria-label="Seções do tema"></nav>
+    <div id="menu-marcacoes" hidden></div>
+  </aside>
+</div>
+
+<div class="busca-fundo" id="busca-fundo" hidden>
+  <div class="busca-caixa" role="dialog" aria-modal="true" aria-label="Buscar no tema">
+    <div class="busca-campo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="busca-input" type="search" placeholder="Buscar em todas as disciplinas…" autocomplete="off">
+      <button id="btn-fechar-busca" class="icon-btn" type="button" aria-label="Fechar busca">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="busca-resultados" id="busca-resultados"></div>
+  </div>
+</div>
+
+<script src="dados/tema-01.js"></script>
+<script src="dados/tema-02.js"></script>
+<script src="dados/tema-03.js"></script>
+<script src="dados/tema-04.js"></script>
+<script src="dados/tema-05.js"></script>
+<script src="dados/tema-06.js"></script>
+<script src="dados/tema-07.js"></script>
+<script src="dados/backend-tema-01.js"></script>
+<script src="dados/backend-tema-02.js"></script>
+<script src="dados/backend-tema-03.js"></script>
+<script src="dados/backend-tema-04.js"></script>
+<script src="dados/backend-tema-05.js"></script>
+<script src="dados/backend-tema-06.js"></script>
+<script src="dados/lps-tema-01.js"></script>
+<script src="dados/lps-tema-02.js"></script>
+<script src="dados/lps-tema-03.js"></script>
+<script src="dados/lps-tema-04.js"></script>
+<script src="dados/lps-tema-05.js"></script>
+<script src="dados/historia-tema-01.js"></script>
+<script src="dados/historia-tema-02.js"></script>
+<script src="dados/historia-tema-03.js"></script>
+<script src="dados/historia-tema-04.js"></script>
+<script src="dados/historia-tema-05.js"></script>
+<script src="dados/historia-tema-06.js"></script>
+<script src="dados/historia-tema-07.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
