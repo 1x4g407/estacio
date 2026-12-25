@@ -12,7 +12,19 @@
       temas: ['lps-tema-01','lps-tema-02','lps-tema-03','lps-tema-04','lps-tema-05'] },
     { id: 'historia', prefixo: 'historia-', nome: 'História dos Povos Indígenas e Afro-descendentes', capa: 'imagens/historia-tema-01/capa.jpg',
       descricao: 'Primeiras populações do Brasil, escravismo indígena, ancestralidade e tradições africanas, quilombos e movimentos negros.',
-      temas: ['historia-tema-01','historia-tema-02','historia-tema-03','historia-tema-04','historia-tema-05','historia-tema-06','historia-tema-07'] }
+      temas: ['historia-tema-01','historia-tema-02','historia-tema-03','historia-tema-04','historia-tema-05','historia-tema-06','historia-tema-07'] },
+    { id: 'medidas', prefixo: 'medidas-', nome: 'Medidas de Esforço de Desenvolvimento de Software', capa: 'imagens/medidas-tema-01/capa.jpg',
+      descricao: 'Fundamentos de métricas e medidas, análise e aplicação de pontos de função, técnicas de estimativa de esforço e custo e estimativas com base estatística.',
+      temas: ['medidas-tema-01','medidas-tema-02','medidas-tema-03','medidas-tema-04','medidas-tema-05'] },
+    { id: 'ihc', prefixo: 'ihc-', nome: 'Engenharia de Usabilidade', capa: 'imagens/ihc-tema-01/capa.jpg',
+      descricao: 'Ergonomia em interação humano-computador, desenvolvimento de interface humano-computador e avaliação de interface humano-computador (heurística, lista de verificação e ensaio de interação).',
+      temas: ['ihc-tema-01','ihc-tema-02','ihc-tema-03'] },
+    { id: 'arquitetura', prefixo: 'arquitetura-', nome: 'Arquitetura de Sistemas', capa: 'imagens/arquitetura-tema-01/capa.jpg',
+      descricao: 'Fundamentos da arquitetura de sistemas, interação entre componentes e construção de componentes, com materiais complementares.',
+      temas: ['arquitetura-tema-01','arquitetura-tema-02','arquitetura-tema-03','arquitetura-complementar-01','arquitetura-complementar-02'] },
+    { id: 'algoritmos', prefixo: 'algoritmos-', nome: 'Algoritmos e Complexidade', capa: 'imagens/algoritmos-tema-01/capa.jpg',
+      descricao: 'Análise de algoritmos e complexidade, recursividade, ordenação avançada, árvores binárias e AVL, grafos e prática.',
+      temas: ['algoritmos-tema-01','algoritmos-tema-03','algoritmos-tema-04','algoritmos-tema-05','algoritmos-tema-06','algoritmos-tema-07'] }
   ];
   var ORDEM = DISCIPLINAS.reduce(function (acc, d) { return acc.concat(d.temas); }, []);
   function disciplinaDe(temaId) {
